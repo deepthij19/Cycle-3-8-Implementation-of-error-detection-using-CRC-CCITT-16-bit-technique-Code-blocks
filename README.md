@@ -19,7 +19,7 @@ To write a program for error detection using the Cyclic Redundancy Check (CRC-16
 
 ## 💻 PROGRAM
 
-```c
+```
 #include<stdio.h>
 #include<string.h>
 #define Nstrlen(g)
@@ -75,12 +75,12 @@ void main() {
 
 
 }
+```
 
-## 💻 OUTPUT
+## OUTPUT:
 
-<img width="724" height="331" alt="image" src="https://github.com/user-attachments/assets/1f5d9e2b-ad28-4b27-8d96-a50fc26f9752" />
+<img width="1057" height="487" alt="image" src="https://github.com/user-attachments/assets/7b20f22e-865d-4561-8306-773950dfba19" />
 
-
-
-
+## Result:
+Thus the error detection using CRC-CCITT[16 bit] technique is implemented and the output is obtained and verified successfully
 
